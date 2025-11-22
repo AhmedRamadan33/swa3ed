@@ -1,0 +1,8 @@
+.img-circle {
+    aspect-ratio: 2 / 2;
+}
+
+iframe{
+    width: 200px !important;
+    height: 200px !important;
+}

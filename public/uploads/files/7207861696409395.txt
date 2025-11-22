@@ -1,0 +1,19 @@
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pfStvnz3Qcs?si=sVFG6JMsVyei5Ivr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+
+
+http://151.236.222.160/
+/home/schemecode/public_html/zadsystem	
+/home/schemecode/public_html/zadwebsite
+
+chmod -R 777 leverre-hrm
+
+151.236.222.160
+root
+Tc%w+Eyk<0fyuRY
+
+
+
+php8.1 /usr/bin/composer install
+php8.1 /usr/local/bin/composer install
+/usr/bin/php8.1 /usr/local/bin/composer install
